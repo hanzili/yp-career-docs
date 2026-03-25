@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/assets/ypca-logo.png" width="200" alt="YPCA Logo">
+  <img src="../../assets/brand/ypca-logo.png" width="200" alt="YPCA Logo">
 </p>
 
 <h1 align="center">YPCA Career Academy – El Kitapçığı</h1>
@@ -36,7 +36,7 @@ ilerlemeyi **görünür, takip edilebilir ve sürdürülebilir** hale getirmekti
 
 | Kimler İçin | Nereden Başlamalı |
 |------------|------------------|
-| Caseworker | [Onboarding Checklist](caseworker/onboarding-checklist.md) |
+| Caseworker | [Caseworker Rehberi](caseworker/index.md) |
 | Mentee | [Başlangıç Rehberi](mentee/getting-started.md) |
 | Herkes | [Kaynaklar](resources/index.md) |
 

@@ -12,7 +12,7 @@ Where possible, templates are kept in Markdown or LaTeX so they are universal an
 ### **LaTeX Resume (Jake’s Template)**
 A clean, ATS-friendly LaTeX resume used by many students in tech, business, and science.
 
-**File:** `./jake-latex-resume.tex`  
+**File:** [jake-latex-resume.tex](../../../../assets/templates/jake-latex-resume.tex)  
 *(Optimized for Overleaf or local LaTeX compilers.)*
 
 ---
@@ -20,7 +20,7 @@ A clean, ATS-friendly LaTeX resume used by many students in tech, business, and 
 ### **Simple Resume (Markdown)**
 A basic resume that mentees can edit quickly without technical skills.
 
-**File:** `./simple-resume.md`
+**File:** [simple-resume.md](simple-resume.md)
 
 ---
 
@@ -28,7 +28,7 @@ A basic resume that mentees can edit quickly without technical skills.
 
 A short, simple cover letter structure mentees can reuse anytime.
 
-**File:** `./cover-letter.md`
+**File:** [cover-letter.md](cover-letter.md)
 
 ---
 
@@ -37,21 +37,21 @@ A short, simple cover letter structure mentees can reuse anytime.
 ### **Semester Planner**
 Helps mentees organize courses, deadlines, and workload.
 
-**File:** `./semester-planner.md`
+**File:** [semester-planner.md](semester-planner.md)
 
 ---
 
 ### **Weekly Study Plan**
 Minimalist layout for planning weekly goals and study sessions.
 
-**File:** `./weekly-study-plan.md`
+**File:** [weekly-study-plan.md](weekly-study-plan.md)
 
 ---
 
 ### **Deadline & Tasks Tracker**
 Track assignments, tests, OSAP deadlines, scholarships, or applications.
 
-**File:** `./deadline-tracker.md`
+**File:** [deadline-tracker.md](deadline-tracker.md)
 
 ---
 
@@ -60,14 +60,14 @@ Track assignments, tests, OSAP deadlines, scholarships, or applications.
 ### **LinkedIn Profile Checklist**
 Step-by-step guide to optimize LinkedIn for job searching.
 
-**File:** `./linkedin-checklist.md`
+**File:** [linkedin-checklist.md](linkedin-checklist.md)
 
 ---
 
 ### **Job Search Tracker**
 Track applications, interview dates, and progress.
 
-**File:** `./job-tracker.md`
+**File:** [job-tracker.md](job-tracker.md)
 
 ---
 
@@ -76,21 +76,21 @@ Track applications, interview dates, and progress.
 ### **Meeting Template**
 Used for weekly/biweekly Career Academy sessions.
 
-**Linked file:** `/caseworker/meeting-template.md`
+**Linked file:** [meeting-template.md](../../caseworker/meeting-template.md)
 
 ---
 
 ### **Diagnosis Template**
 Structured assessment to understand a mentee’s background, blockers, and needs.
 
-**Linked file:** `/caseworker/diagnosis-overview.md`
+**Linked file:** [diagnosis-overview.md](../../caseworker/diagnosis-overview.md)
 
 ---
 
-### **Caseworker Log Format**
-Clean format for writing session logs.
+### **Log Platform Guidance**
+Operational guidance for writing, reviewing, and governing public-safe logs.
 
-**Linked file:** `/data/logs.md`
+**Linked file:** [usage-and-governance.md](../../log-platform/usage-and-governance.md)
 
 ---
 

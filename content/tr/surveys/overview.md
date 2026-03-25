@@ -91,4 +91,4 @@ Our programs are designed for **real young professionals and students, not ideal
 
 ## Explore the Findings
 
-👉 **[2025 Survey Findings](/surveys/findings-2025.md)**
+👉 **[2025 Survey Findings](findings-2025.md)**

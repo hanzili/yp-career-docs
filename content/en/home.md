@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/assets/ypca-logo.png" width="200" alt="YPCA Logo">
+  <img src="../../assets/brand/ypca-logo.png" width="200" alt="YPCA Logo">
 </p>
 
 <h1 align="center">YPCA Career Academy - Public Handbook</h1>
@@ -31,7 +31,7 @@ The goal of Career Academy is to ensure that no mentee is left alone in their ca
 ##  How to Use This Handbook
 | Audience | Where to Start |
 |-----------|----------------|
-| Caseworker | [Onboarding Checklist](caseworker/index.md) |
+| Caseworker | [Caseworker Guide](caseworker/index.md) |
 | Mentee | [Getting Started Guide](mentee/getting-started.md) |
 | Everyone | [Resources](resources/index.md) |
 

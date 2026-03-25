@@ -3,8 +3,6 @@
 This is the **private internal documentation** for the organization.  
 Keep any sensitive or personally identifiable information here only.
 
-You can run this locally with:
+This folder was intentionally **not** migrated into the public `content/` tree.
 
-```bash
-cd private
-docsify serve .
+If a private Wiki.js space is needed later, it should be structured and imported separately from the public bilingual content.

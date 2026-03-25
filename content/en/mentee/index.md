@@ -54,8 +54,8 @@ Here, you’ll find everything you need to understand how the Academy works, how
 
 - [About YPCA](../about/mission.md)  
 - [Caseworker Guide](../people/caseworkers.md)  
-- [Programs & Events](../programs/events.md)  
-- [Surveys & Feedback](../about/surveys/overview.md)
+- [Programs & Events](../programs/index.md)  
+- [Surveys & Feedback](../surveys/overview.md)
 
 ---
 
