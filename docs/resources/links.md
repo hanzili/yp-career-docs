@@ -27,6 +27,7 @@ All links are Canada-friendly and student-oriented.
 - LinkedIn Jobs — https://www.linkedin.com/jobs/
 - Government of Canada Job Bank — https://www.jobbank.gc.ca/home
 - Toronto Jobs Board — https://www.toronto.ca/jobs/
+- Hanzilla Jobs (daily-updated Canadian student/recent-grad internships, co-ops, new grad, junior and entry-level roles) — https://jobs.hanzilla.co/internships/
 
 ### **Tech & Specialized Job Boards**
 - Tech Jobs Canada — https://www.techjobs.ca/
